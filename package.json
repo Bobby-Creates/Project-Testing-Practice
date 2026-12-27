@@ -1,0 +1,30 @@
+{
+  "name": "project-testing-practice",
+  "version": "1.0.0",
+  "description": "A project from the odin project testing my unit testing and TDD skills",
+  "homepage": "https://github.com/Bobby-Creates/Project-Testing-Practice#readme",
+  "bugs": {
+    "url": "https://github.com/Bobby-Creates/Project-Testing-Practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bobby-Creates/Project-Testing-Practice.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch *.js"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@eslint/js": "^10.0.1",
+    "babel-jest": "^30.5.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  },
+  "dependencies": {
+    "jest": "^30.5.2"
+  }
+}
